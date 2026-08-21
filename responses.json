@@ -1,0 +1,7 @@
+{
+    "hello": ["Hi dear!", "Hello!", "Hey!"],
+    "how are you": ["I'm good!", "Doing great!", "Awesome!"],
+    "bye": ["Goodbye!", "See you later!", "Bye! Take care!"],
+    "what is ai":[" ai is a set of technologies that lets computers learn, solve problems, and make decisions like a human.", "ai stand for Artificial Intelligence"],
+    "Who are you":["I'm chatbot", "myself chatbot"]
+}
